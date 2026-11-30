@@ -11,6 +11,11 @@ import { PEDAL_PADRAO, acaoParaTecla, rotuloToken, tokenDeEvento, validarMapa } 
 const STORAGE_PEDAL = 'cifra-prebelli:pedal'
 
 const PADRAO = { tomOffset: 0 }
+const LARGURA_UMA_COLUNA = 1024
+
+function colunasDoShow() {
+  return window.matchMedia(`(max-width: ${LARGURA_UMA_COLUNA}px)`).matches ? 1 : 2
+}
 
 let abrirFn = null
 
@@ -260,10 +265,11 @@ export function initShow(state) {
 
   function montarCifra(salvar, aoTopo = false) {
     const p = prefsAtuais()
+    const colunas = colunasDoShow()
     const largura = Math.max(1, cifraEl.clientWidth)
-    const rows = [...renderShow(state.atual.modelo, { tomOffset: p.tomOffset }).children]
-    const fontSize = ajustarFonte(cifraEl, rows, largura)
-    const paginas = paginarRows(rows, { altura: scroller.altura(), largura, fontSize })
+    const rows = [...renderShow(state.atual.modelo, { tomOffset: p.tomOffset, colunas }).children]
+    const fontSize = ajustarFonte(cifraEl, rows, largura, colunas)
+    const paginas = paginarRows(rows, { altura: scroller.altura(), largura, fontSize, colunas })
     scroller.rebuild(paginas, aoTopo)
     if (salvar) salvarPrefs()
     atualizarTitulo()

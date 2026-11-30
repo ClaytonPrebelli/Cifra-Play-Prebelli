@@ -1137,7 +1137,10 @@
       "duracao": 306,
       "estilos": [
         "MPB"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "ADRIANA CALCANHOTO - FICO ASSIM SEM VOCE.txt",
@@ -1347,7 +1350,10 @@
       "duracao": 201,
       "estilos": [
         "MPB"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "DJAVAN - OCEANO.txt",
@@ -1449,9 +1455,11 @@
       "capotraste": null,
       "duracao": 254,
       "estilos": [
-        "Moda",
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "CAETANO VELOSO - SAMBA DE VERAO.txt",
@@ -1473,7 +1481,10 @@
       "duracao": 260,
       "estilos": [
         "MPB"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "DJAVAN - SINA.txt",
@@ -1495,7 +1506,10 @@
       "duracao": 254,
       "estilos": [
         "MPB"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "CAETANO VELOSO - SOZINHO.txt",
@@ -1517,7 +1531,10 @@
       "duracao": 243,
       "estilos": [
         "MPB"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "ANA VILELA - TREM BALA.txt",
@@ -1575,7 +1592,10 @@
       "duracao": 242,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "SKANK - AINDA GOTO DELA.txt",
@@ -1597,7 +1617,10 @@
       "duracao": 266,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "RITA LEE - AMOR E SEXO.txt",
@@ -1619,7 +1642,10 @@
       "duracao": 242,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "LOS HERMANOS - ANA JULIA.txt",
@@ -1652,7 +1678,10 @@
       "duracao": 248,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "FELIPE E ARAUJO - A MALA E FALSA.txt",
@@ -1699,7 +1728,10 @@
       "duracao": 214,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "PLBE RUDE - ATE QUANDO ESPERAR.txt",
@@ -1732,7 +1764,10 @@
       "duracao": 191,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "NENHUM DE NOS - CAMILA CAMILA.txt",
@@ -1743,7 +1778,10 @@
       "duracao": 297,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "LS JACK - CARLA.txt",
@@ -1776,7 +1814,10 @@
       "duracao": 293,
       "estilos": [
         "Rock"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "KID ABELHA - COMO EU QUERO.txt",
@@ -1918,7 +1959,10 @@
       "estilos": [
         "Sertanejo Romântico",
         "Moda"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "JORGE E MATEUS - CHORA VIOLA - CAMINHEIRO - LADRAO DE MUIE - CAMPEAO - A VACA FOI PRO BREJO.txt",
@@ -1943,7 +1987,10 @@
       "duracao": 229,
       "estilos": [
         "Sertanejo Universitário"
-      ]
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
     },
     {
       "id": "IRENE CARA - WHAT A FEELING.txt",
@@ -1958,6 +2005,335 @@
       "prefs": {
         "tomOffset": 0
       }
+    },
+    {
+      "id": "PITTY - EQUALIZE.txt",
+      "artista": "PITTY",
+      "titulo": "EQUALIZE",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 232,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "ICARO E GILMAR - DOM DA VIDA.txt",
+      "artista": "ICARO E GILMAR",
+      "titulo": "DOM DA VIDA",
+      "tomBase": "F#m",
+      "capotraste": null,
+      "duracao": 180,
+      "estilos": [
+        "Moda",
+        "Sertanejo Romântico"
+      ],
+      "prefs": {
+        "tomOffset": -2
+      }
+    },
+    {
+      "id": "JOAO CARREIRO E CAPATAZ - PREFACIO.txt",
+      "artista": "JOAO CARREIRO E CAPATAZ",
+      "titulo": "PREFACIO",
+      "tomBase": "Eb",
+      "capotraste": 3,
+      "duracao": 195,
+      "estilos": [
+        "Moda",
+        "Sertanejo Romântico"
+      ]
+    },
+    {
+      "id": "JOAO CARREIRO - PINGA NA GUELA.txt",
+      "artista": "JOAO CARREIRO",
+      "titulo": "PINGA NA GUELA",
+      "tomBase": "B",
+      "capotraste": 2,
+      "duracao": 180,
+      "estilos": [
+        "Moda",
+        "Sertanejo Romântico"
+      ]
+    },
+    {
+      "id": "JOAO CARREIRO - NUNCA NAMORE UM COWBOY.txt",
+      "artista": "JOAO CARREIRO",
+      "titulo": "NUNCA NAMORE UM COWBOY",
+      "tomBase": "E",
+      "capotraste": null,
+      "duracao": 190,
+      "estilos": [
+        "Moda",
+        "Sertanejo Romântico"
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
+    },
+    {
+      "id": "LEGIAO URBANA - EU ERA UM LOBISOMEN JUVENIL.txt",
+      "artista": "LEGIAO URBANA",
+      "titulo": "EU ERA UM LOBISOMEN JUVENIL",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 349,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "COGUMELO DE PLUTAO - ESPERANDO NA JANELA.txt",
+      "artista": "COGUMELO DE PLUTAO",
+      "titulo": "ESPERANDO NA JANELA",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 240,
+      "estilos": [
+        "Rock"
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
+    },
+    {
+      "id": "CAMISA DE VENUS - EU NAO MATEI JOANA DARC.txt",
+      "artista": "CAMISA DE VENUS",
+      "titulo": "EU NAO MATEI JOANA DARC",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 233,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "RAUL SEIXAS - EU NASCI HA 10 MIL ANOS.txt",
+      "artista": "RAUL SEIXAS",
+      "titulo": "EU NASCI HA 10 MIL ANOS",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 296,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "IRA E PITTY - EU QUERO SEMPRE MAIS.txt",
+      "artista": "IRA E PITTY",
+      "titulo": "EU QUERO SEMPRE MAIS",
+      "tomBase": "C",
+      "capotraste": null,
+      "duracao": 230,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "CAZUZA - EXAGERADO.txt",
+      "artista": "CAZUZA",
+      "titulo": "EXAGERADO",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 204,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "LEONI - GAROTOS.txt",
+      "artista": "LEONI",
+      "titulo": "GAROTOS",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 251,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "BLITZ - HA DOIS PASSOS DO PARAISO.txt",
+      "artista": "BLITZ",
+      "titulo": "HA DOIS PASSOS DO PARAISO",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 207,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "ZECA BALERO - HEAVY METAL DO SENHOR.txt",
+      "artista": "ZECA BALERO",
+      "titulo": "HEAVY METAL DO SENHOR",
+      "tomBase": "A",
+      "capotraste": null,
+      "duracao": 240,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "LEGIAO URBANA - HOJE A NOITE NAO TEM LUAR.txt",
+      "artista": "LEGIAO URBANA",
+      "titulo": "HOJE A NOITE NAO TEM LUAR",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 190,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "PARALAMAS DO SUCESSO - LA BELLA LUNA.txt",
+      "artista": "PARALAMAS DO SUCESSO",
+      "titulo": "LA BELLA LUNA",
+      "tomBase": "E",
+      "capotraste": null,
+      "duracao": 187,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "LEGIAO URBANA - MAIS UMA VEZ.txt",
+      "artista": "LEGIAO URBANA",
+      "titulo": "MAIS UMA VEZ",
+      "tomBase": "A#",
+      "capotraste": 1,
+      "duracao": 239,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "CASSIA ELLER - MALANDRAGEM.txt",
+      "artista": "CASSIA ELLER",
+      "titulo": "MALANDRAGEM",
+      "tomBase": "Dm",
+      "capotraste": null,
+      "duracao": 244,
+      "estilos": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "ELIS REGINA - MADALENA.txt",
+      "artista": "ELIS REGINA",
+      "titulo": "MADALENA",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 192,
+      "estilos": [
+        "Pagode/Samba"
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
+    },
+    {
+      "id": "U2 - WITH OR WITHOUT YOU.txt",
+      "artista": "U2",
+      "titulo": "WITH OR WITHOUT YOU",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 331,
+      "estilos": [
+        "Internacional"
+      ]
+    },
+    {
+      "id": "MANO WALTER - NAO DEIXO NAO.txt",
+      "artista": "MANO WALTER",
+      "titulo": "NAO DEIXO NAO",
+      "tomBase": "G",
+      "capotraste": null,
+      "duracao": 200,
+      "estilos": [
+        "Sertanejo Universitário"
+      ]
+    },
+    {
+      "id": "LAUANA PRADO - ME LEVA PRA CASA - ESCRITO NAS ESTRELAS - SAUDADE.txt",
+      "artista": "LAUANA PRADO",
+      "titulo": "ME LEVA PRA CASA - ESCRITO NAS ESTRELAS - SAUDADE",
+      "tomBase": "A",
+      "capotraste": null,
+      "duracao": 263,
+      "estilos": [
+        "Sertanejo Universitário"
+      ]
+    },
+    {
+      "id": "ALANZIM COREANO - PEGA O GUANABARA.txt",
+      "artista": "ALANZIM COREANO",
+      "titulo": "PEGA O GUANABARA",
+      "tomBase": "B",
+      "capotraste": null,
+      "duracao": 177,
+      "estilos": [
+        "Sertanejo Universitário",
+        "Xote/Forró"
+      ]
+    },
+    {
+      "id": "GUILHERME E SANTIAGO - E DAI - TA SE ACHANDO.txt",
+      "artista": "GUILHERME E SANTIAGO",
+      "titulo": "E DAI - TA SE ACHANDO",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 232,
+      "estilos": [
+        "Sertanejo Universitário"
+      ]
+    },
+    {
+      "id": "JOAO PAULO E DANIEL - MINHA ESTRELA PERDIDA.txt",
+      "artista": "JOAO PAULO E DANIEL",
+      "titulo": "MINHA ESTRELA PERDIDA",
+      "tomBase": "D",
+      "capotraste": null,
+      "duracao": 253,
+      "estilos": [
+        "Sertanejo Romântico"
+      ],
+      "prefs": {
+        "tomOffset": 0
+      }
+    },
+    {
+      "id": "HUGO PENA E GABRIL - PARECE CASTIGO.txt",
+      "artista": "HUGO PENA E GABRIL",
+      "titulo": "PARECE CASTIGO",
+      "tomBase": "A",
+      "capotraste": null,
+      "duracao": 247,
+      "estilos": [
+        "Sertanejo Universitário"
+      ]
+    },
+    {
+      "id": "MARILIA MENDONCA - QUERO VOCE DO JEITO QUE QUISER.txt",
+      "artista": "MARILIA MENDONCA",
+      "titulo": "QUERO VOCE DO JEITO QUE QUISER",
+      "tomBase": "E",
+      "capotraste": 2,
+      "duracao": 217,
+      "estilos": [
+        "Sertanejo Universitário"
+      ]
+    },
+    {
+      "id": "MARILIA MENDONÇA - GRAVETO.txt",
+      "artista": "MARILIA MENDONÇA",
+      "titulo": "GRAVETO",
+      "tomBase": "A",
+      "capotraste": 2,
+      "duracao": 171,
+      "estilos": [
+        "Sertanejo Universitário",
+        "Sertanejo Romântico"
+      ]
     }
   ],
   "ordens": {

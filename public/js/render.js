@@ -52,7 +52,7 @@ function montarCompasso(c, idx) {
   return row
 }
 
-export function renderShow(modelo, { tomOffset = 0, colunas = 3 } = {}) {
+export function renderShow(modelo, { tomOffset = 0, colunas = 2 } = {}) {
   const container = document.createElement('div')
   container.className = 'show-cifra'
   container.dataset.colunas = String(colunas)
@@ -80,8 +80,9 @@ export function renderShow(modelo, { tomOffset = 0, colunas = 3 } = {}) {
   return container
 }
 
-export function ajustarFonte(cifraEl, rows, largura) {
-  const colW = Math.max(100, (largura - GAP_COLUNAS) / 2)
+export function ajustarFonte(cifraEl, rows, largura, colunas = 2) {
+  const n = Math.max(1, Math.min(3, colunas))
+  const colW = Math.max(100, n === 1 ? largura : (largura - GAP_COLUNAS * (n - 1)) / n)
   const lens = []
   for (const row of rows) {
     for (const linha of row.querySelectorAll('.linha-acordes, .linha-letra')) {
@@ -129,12 +130,12 @@ export function ajustarFonte(cifraEl, rows, largura) {
   return valor
 }
 
-function criarPagina(altura, c1, c2) {
+function criarPagina(altura, cols) {
   const p = document.createElement('div')
   p.className = 'pagina'
   p.style.height = `${altura}px`
   p.style.overflow = 'hidden'
-  for (const col of [c1, c2]) {
+  for (const col of cols) {
     const d = document.createElement('div')
     d.className = 'col'
     d.append(...col)
@@ -143,9 +144,10 @@ function criarPagina(altura, c1, c2) {
   return p
 }
 
-export function paginarRows(rows, { altura, largura, fontSize }) {
+export function paginarRows(rows, { altura, largura, fontSize, colunas = 2 }) {
   if (!altura || !largura) return []
-  const colW = Math.max(100, (largura - GAP_COLUNAS) / 2)
+  const n = Math.max(1, Math.min(3, colunas))
+  const colW = Math.max(100, n === 1 ? largura : (largura - GAP_COLUNAS * (n - 1)) / n)
   const med = document.createElement('div')
   med.className = 'show-cifra'
   if (fontSize) med.style.setProperty('--show-fs', fontSize)
@@ -164,31 +166,29 @@ export function paginarRows(rows, { altura, largura, fontSize }) {
   }
 
   const paginas = []
-  let c1 = []
-  let c2 = []
-  let h1 = 0
-  let h2 = 0
+  let cols = Array.from({ length: n }, () => [])
+  let hs = Array(n).fill(0)
   const novaPagina = () => {
-    if (c1.length || c2.length) paginas.push(criarPagina(altura, c1, c2))
+    if (cols.some((c) => c.length)) paginas.push(criarPagina(altura, cols))
   }
 
   for (const row of rows) {
     const hr = alturaLinha(row)
-    if (h1 + hr <= altura) {
-      c1.push(row)
-      h1 += hr
-      continue
+    let colocado = false
+    for (let i = 0; i < n; i++) {
+      if (hs[i] + hr <= altura) {
+        cols[i].push(row)
+        hs[i] += hr
+        colocado = true
+        break
+      }
     }
-    if (h2 + hr <= altura) {
-      c2.push(row)
-      h2 += hr
-      continue
-    }
+    if (colocado) continue
     novaPagina()
-    c1 = [row]
-    h1 = hr
-    c2 = []
-    h2 = 0
+    cols = Array.from({ length: n }, () => [])
+    hs = Array(n).fill(0)
+    cols[0].push(row)
+    hs[0] = hr
   }
   novaPagina()
   med.remove()

@@ -1,6 +1,6 @@
 [REFRAO]
 SUBIR 1 VIRTUAL
-[FIM
+[FIM]
 Gm
 Quando a noite cai
 Gm/F
